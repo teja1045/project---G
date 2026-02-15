@@ -1,0 +1,125 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #0e1320;
+  color: #ecf2ff;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1f2b46, #0b0f1a 60%);
+}
+
+.app-shell {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero {
+  background: linear-gradient(120deg, #4f46e5, #ec4899);
+  border-radius: 16px;
+  padding: 1.6rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.4rem;
+}
+
+.stats {
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.banners,
+.menu-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.two-col {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.card {
+  border: 1px solid #2f3b5f;
+  background: #151d30;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.banner button,
+form button,
+.chip {
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  cursor: pointer;
+}
+
+.chips {
+  margin-top: 1.4rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chip {
+  background: #2b3658;
+}
+
+.chip.active {
+  background: #ec4899;
+}
+
+.tags {
+  margin-top: 0.6rem;
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.tags span {
+  font-size: 0.72rem;
+  background: #2f3b5f;
+  border-radius: 999px;
+  padding: 0.2rem 0.5rem;
+}
+
+.queue-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+  align-items: center;
+}
+
+form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+input,
+select {
+  margin-top: 0.3rem;
+  width: 100%;
+  border: 1px solid #334168;
+  background: #0c1325;
+  color: #eff4ff;
+  border-radius: 8px;
+  padding: 0.55rem;
+}
+
+.loading {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+}
+
+.message {
+  margin-top: 0.8rem;
+  color: #fcd34d;
+}
